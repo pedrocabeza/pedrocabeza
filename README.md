@@ -20,7 +20,7 @@
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="55%" valign="top">
 
 - 🎥 Trabalho com **câmeras, visão computacional e automação**
 - 💻 Desenvolvo aplicações web com **React, Vite, Node.js e Express**
@@ -29,9 +29,9 @@
 - ⚡ Curiosidade: gosto de entender como as coisas funcionam por dentro
 
 </td>
-<td width="40%" align="center">
+<td width="45%" align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrocabeza&layout=donut&theme=tokyonight&hide_border=true&title_color=00d4ff&langs_count=6&card_width=320" />
+<img src="https://raw.githubusercontent.com/pedrocabeza/pedrocabeza/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
 
 </td>
 </tr>
@@ -61,14 +61,6 @@
 
 ## 🚀 Projetos em destaque
 
-<div align="center">
-
-<a href="https://github.com/pedrocabeza/VestBem">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=pedrocabeza&repo=VestBem&theme=tokyonight&hide_border=true&title_color=00d4ff" />
-</a>
-
-</div>
-
 | | Projeto | Sobre |
 |:---:|---|---|
 | 👕 | [**VestBem**](https://github.com/pedrocabeza/VestBem) | Plataforma acadêmica de doação de itens em bom estado, com pontos de coleta, campanhas e um sistema de **20 insígnias** de recompensa. React + Vite no front e API em Express |
@@ -81,12 +73,13 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=pedrocabeza&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&title_color=00d4ff&icon_color=3b4fd8&locale=pt-br" />
+<img width="98%" src="https://raw.githubusercontent.com/pedrocabeza/pedrocabeza/main/profile-summary-card-output/tokyonight/0-profile-details.svg" />
+
+<img height="170" src="https://raw.githubusercontent.com/pedrocabeza/pedrocabeza/main/profile-summary-card-output/tokyonight/3-stats.svg" />
 <img height="170" src="https://streak-stats.demolab.com?user=pedrocabeza&theme=tokyonight&hide_border=true&locale=pt_BR&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff" />
 
-<br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=pedrocabeza&theme=tokyo-night&hide_border=true&area=true&color=00d4ff&line=3b4fd8&point=ffffff&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%20dias" />
+<img height="170" src="https://raw.githubusercontent.com/pedrocabeza/pedrocabeza/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
+<img height="170" src="https://raw.githubusercontent.com/pedrocabeza/pedrocabeza/main/profile-summary-card-output/tokyonight/4-productive-time.svg" />
 
 </div>
 
